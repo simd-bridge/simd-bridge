@@ -1,0 +1,13 @@
+[package]
+name = "simd-bridge"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "A portable and ergonomic SIMD acceleration library for Rust."
+readme = "README.md"
+repository = "https://github.com/your-org/simd-bridge"
+keywords = ["simd", "vectorization", "performance", "rust"]
+categories = ["algorithms", "hardware-support", "mathematics"]
+
+[lib]
+path = "src/lib.rs"
